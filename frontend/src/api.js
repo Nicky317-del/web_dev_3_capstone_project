@@ -1,4 +1,4 @@
-const BASE = import.meta.env.VITE_API_URL || 'http://localhost:5000/api';
+const BASE = import.meta.env.VITE_API_URL || 'https://web-dev-3-capstone-project-r7gj.onrender.com/api';
 const KEY = 'tubelite_auth';
 
 export const store = {

@@ -61,7 +61,7 @@ export default function Home() {
       </div>
 
       {tag && <h2>Tagged "{tag}"</h2>}
-           {error && <p className="error">{error}. Make sure the server is running (http://localhost:5000/api/health).</p>}
+           {error && <p className="error">{error}. Make sure the server is running (https://web-dev-3-capstone-project-r7gj.onrender.com/api/health).</p>}
       {ytError && <p className="error">{ytError}</p>}
 
       {resume.length > 0 && !query && !tag && (
