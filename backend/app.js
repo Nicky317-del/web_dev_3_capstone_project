@@ -10,12 +10,14 @@ import routes from './routes/index.js';
 const app = express();
 
 // Allow the React dev server on any local port, plus CLIENT_URL when the client is hosted elsewhere
-app.use(cors({
-  origin: (origin, cb) => {
-    const ok = !origin || /^http:\/\/(localhost|127\.0\.0\.1):\d+$/.test(origin) || origin === process.env.CLIENT_URL;
-    cb(null, ok);
-  },
-}));
+// app.use(cors({
+//   origin: (origin, cb) => {
+//     const ok = !origin || /^http:\/\/(localhost|127\.0\.0\.1):\d+$/.test(origin) || origin === process.env.CLIENT_URL;
+//     cb(null, ok);
+//   },
+// }));
+
+app.use(cors())
 app.use(express.json());
 
 app.get('/api/health', (req, res) => res.json({ app: 'TubeLite API', status: 'ok' }));
